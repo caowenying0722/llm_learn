@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+data/memory.json
+data/traces/
+data/reports/
+data/benchmark_results.jsonl
+runs/

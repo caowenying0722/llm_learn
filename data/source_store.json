@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1",
+    "title": "agent_intro.md",
+    "locator": "agent_intro.md:1",
+    "snippet": "# LLM Agent 入门资料",
+    "source_type": "local",
+    "credibility": "high",
+    "date_accessed": "2026-05-15",
+    "url": ""
+  },
+  {
+    "id": "2",
+    "title": "agent_intro.md",
+    "locator": "agent_intro.md:3",
+    "snippet": "LLM Agent 是一个由大语言模型驱动的程序。它不只是一次性回答问题，还会围绕目标进行多步循环：",
+    "source_type": "local",
+    "credibility": "high",
+    "date_accessed": "2026-05-15",
+    "url": ""
+  },
+  {
+    "id": "3",
+    "title": "Mock web result: LLM Agent",
+    "locator": "https://example.com/search?q=LLM%20Agent",
+    "snippet": "Mock result for 'LLM Agent'. Configure SEARCH_PROVIDER=brave and SEARCH_API_KEY to use real web search.",
+    "source_type": "web",
+    "credibility": "low",
+    "date_accessed": "2026-05-15",
+    "url": "https://example.com/search?q=LLM%20Agent"
+  },
+  {
+    "id": "4",
+    "title": "LLM Agent overview",
+    "locator": "https://example.com/llm-agent-overview",
+    "snippet": "LLM agents combine models, tools, memory, planning, and feedback loops.",
+    "source_type": "web",
+    "credibility": "low",
+    "date_accessed": "2026-05-15",
+    "url": "https://example.com/llm-agent-overview"
+  },
+  {
+    "id": "5",
+    "title": "LLM Agents - Prompt Engineering Guide",
+    "locator": "https://www.promptingguide.ai/research/llm-agents",
+    "snippet": "When building LLM agents, an LLM serves as the main controller or \"brain\" that controls a flow of operations needed to complete a task or user ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "https://www.promptingguide.ai/research/llm-agents"
+  },
+  {
+    "id": "6",
+    "title": "Introduction to LLM Agents",
+    "locator": "NVIDIA Technical Blog",
+    "snippet": "https://developer.nvidia.com/blog/introduction-to-llm-agents/ | In this post, I introduce LLM-powered agents and discuss what an agent is and some use cases for enterprise applications.",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "NVIDIA Technical Blog"
+  },
+  {
+    "id": "7",
+    "title": "LLM Agents: The Complete Guide for 2026 - Truefoundry",
+    "locator": "https://www.truefoundry.com/blog/llm-agents",
+    "snippet": "Learn what LLM agents are and how they leverage large language models to perform tasks, enhance planning, and manage memory for accurate AI ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "https://www.truefoundry.com/blog/llm-agents"
+  },
+  {
+    "id": "8",
+    "title": "Introduction to LLM Agents - NVIDIA Technical Blog",
+    "locator": "https://developer.nvidia.com/blog/introduction-to-llm-agents/",
+    "snippet": "In this post, I introduce LLM-powered agents and discuss what an agent is and some use cases for enterprise applications.",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "https://developer.nvidia.com/blog/introduction-to-llm-agents/"
+  },
+  {
+    "id": "9",
+    "title": "agent_intro.md",
+    "locator": "agent_intro.md:11",
+    "snippet": "一个最小 Agent 通常包含模型、提示词、工具、记忆和循环控制。",
+    "source_type": "local",
+    "credibility": "high",
+    "date_accessed": "2026-05-15",
+    "url": ""
+  },
+  {
+    "id": "10",
+    "title": "新能源汽车上中下游产业链图谱 - 新浪财经",
+    "locator": "https://finance.sina.com.cn/wm/2025-04-14/doc-inetciyr8294353.shtml",
+    "snippet": "新能源汽车产业链分为：上游-原材料、零部件，中游-整车制造，下游-汽车服务。 02. 新能源汽车 ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "https://finance.sina.com.cn/wm/2025-04-14/doc-inetciyr8294353.shtml"
+  },
+  {
+    "id": "11",
+    "title": "[PDF] 新能源汽车产业链解析",
+    "locator": "http://pdf.dfcfw.com/pdf/H3_AP201711211055279802_1.PDF",
+    "snippet": "新能源车属于新兴行业，产业链长，涉及多个行业的发展。与传统汽车行业不. 同。“三电”（电池、电机和电控）取代“三大件”（发动机、 ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "http://pdf.dfcfw.com/pdf/H3_AP201711211055279802_1.PDF"
+  },
+  {
+    "id": "12",
+    "title": "新能源汽车产业链一张图梳理（各零部件厂商供应链） - 电子工程专辑",
+    "locator": "https://www.eet-china.com/mp/a371687.html",
+    "snippet": "汽车产业链主要由五大部分组成，包括汽车整车制造业，汽车部件制造业，部件制造相关工业，汽车服务贸易业和汽车产业支撑体系。其中以汽车整车制造业为核心， ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "https://www.eet-china.com/mp/a371687.html"
+  },
+  {
+    "id": "13",
+    "title": "新能源汽车产业链一张图梳理（各零部件厂商供应链）",
+    "locator": "http://shanqx.com/index.php?m=home&c=View&a=index&aid=2189",
+    "snippet": "汽车产业链主要由五大部分组成，包括汽车整车制造业，汽车部件制造业，部件制造相关工业，汽车服务贸易业和汽车产业支撑体系。 其中以汽车整车制造业为核心， ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "http://shanqx.com/index.php?m=home&c=View&a=index&aid=2189"
+  },
+  {
+    "id": "14",
+    "title": "白皮书- 新能源汽车产业链：洞察未来趋势 - GLG格理集团",
+    "locator": "https://glginc.cn/whitepapers/ebook-new-energy-vehicle-supplychain/",
+    "snippet": "本文特别呈现GLG 精选深度洞察，分享新能源汽车产业链领域的主要趋势：. 智能化和网联化; 电动化和绿色 ...",
+    "source_type": "web",
+    "credibility": "medium",
+    "date_accessed": "2026-05-15",
+    "url": "https://glginc.cn/whitepapers/ebook-new-energy-vehicle-supplychain/"
+  }
+]
